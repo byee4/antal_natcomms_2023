@@ -14,7 +14,7 @@ B. Yee's code for the hnRNP F eCLIP analysis in:
 
 | File | Description | Feeds |
 |---|---|---|
-| `scripts/for_corina/20180905_corina_hnrnpf_clip.yaml` | Input manifest for the single-end eCLIP pipeline (`eCLIP_singleend`, `wf_get_peaks_scatter_se.cwl`; adapters file from the eclip 0.2.2 install; hg19). UMI extraction, adapter trimming, RepBase repeat removal, STAR mapping, PCR duplicate removal, CLIPper peaks, input normalization and peak compression. | hnRNP F peaks in AA0779E cells (the `...peakClusters.normed.compressed.bed` file that the notebook reads, after annotation against GENCODE v19); bigWigs probably used for the Fig. 3b PRMT1 browser tracks (probable) |
+| `scripts/for_corina/20180905_corina_hnrnpf_clip.yaml` | Input manifest for the single-end eCLIP pipeline (`eCLIP_singleend`, `wf_get_peaks_scatter_se.cwl`; adapters file from the eclip 0.2.2 install; hg19). UMI extraction, adapter trimming, RepBase repeat removal, STAR mapping, PCR duplicate removal, CLIPper peaks, input normalization and peak compression. | hnRNP F peaks in AA0779E cells (the `...peakClusters.normed.compressed.bed` file that the notebook reads, after annotation against GENCODE v19); bigWigs (Fig. 3b browser tracks not traced to code) |
 | `notebooks/permanent_data/manuscript_figure_check.ipynb` | Reads the annotated, filtered AA0779E peaks (5,530 peaks), keeps peaks with -log10 P >= 3 and log2 FC >= 3, splits multi-gene peaks, and writes the set of bound gene names (1,650; cell 7). Cell 8 writes a second list with multi-gene peaks dropped (1,581), which the paper does not use. | Supplementary Data 1 (1,650 genes, exact match); ">1600 bound RNAs" in Results; eCLIP circle of the Fig. 3a Venn diagram |
 
 ## Tools
