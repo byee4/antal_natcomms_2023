@@ -1,0 +1,37 @@
+#!/usr/bin/env eCLIP_singleend
+
+### eCLIP_singleend ###
+### wf_get_peaks_scatter_se.cwl ###
+
+dataset: HNRNPF
+
+species: hg19
+
+chrom_sizes:
+  class: File
+  path: /projects/ps-yeolab3/bay001/for_drylab/inputs/hg19.chrom.sizes
+
+speciesGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab3/bay001/for_drylab/inputs/hg19_star_sjdb
+
+repeatElementGenomeDir:
+  class: Directory
+  path: /projects/ps-yeolab/genomes/RepBase18.05.fasta/species_specic/homo_sapiens_repbase
+
+samples:
+  - 
+    - ip_read:
+      name: AA0779E_CLIP
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20180905_corina_hnrnpf_clip/AA0779E_S21_R1_001.fastq.gz
+
+    - input_read:
+      name: AA0779E_INPUT
+      read1:
+        class: File
+        path: /projects/ps-yeolab4/seqdata/20180905_corina_hnrnpf_clip/AA0779E_Input_S26_R1_001.fastq.gz
+adapters:
+  class: File
+  path: /projects/ps-yeolab4/software/eclip/0.2.2/examples/inputs/a_adapters.fasta
